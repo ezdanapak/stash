@@ -54,6 +54,7 @@ extra_css:
 
 markdown_extensions:
   - tables
+  - sane_lists
   - attr_list
   - md_in_html
   - admonition
@@ -82,6 +83,7 @@ nav:
       - AI ინსტრუმენტები: ai/ai-tools.md
       - Security Audit Skill: ai/security-audit-skill.md
       - 12 უსაფრთხოების რეპო: ai/security-repos.md
+      - Vibe-coding-ის უსაფრთხოების ჩეკლისტი: ai/vibe-security-checklist.md
       - Claude Code-ის 15 ბრძანება: ai/claude-code-commands.md
   - პრომპტები:
       - ქართული ენის რედაქტორი: ai/prompts/georgian-editor.md

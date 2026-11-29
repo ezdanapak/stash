@@ -48,6 +48,14 @@ hide:
 
     [:octicons-arrow-right-24: გახსნა](ai/security-repos.md)
 
+-   :material-clipboard-check-outline:{ .lg .middle } **Vibe-coding-ის უსაფრთხოების ჩეკლისტი**
+
+    ---
+
+    27 შემოწმება 5 ფენად და მზა პრომპტი, რომ AI-ით აწყობილი აპი გაშვებამდე შეამოწმო.
+
+    [:octicons-arrow-right-24: გახსნა](ai/vibe-security-checklist.md)
+
 -   :material-console:{ .lg .middle } **Claude Code-ის 15 ბრძანება**
 
     ---
