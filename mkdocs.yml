@@ -87,6 +87,7 @@ nav:
       - Claude Code-ის 15 ბრძანება: ai/claude-code-commands.md
   - პრომპტები:
       - ქართული ენის რედაქტორი: ai/prompts/georgian-editor.md
+      - Claude Prompt Codes: ai/prompts/claude-prompt-codes.md
   - ბმულები: links.md
   - ჯგუფები: groups.md
   - Inbox: inbox.md

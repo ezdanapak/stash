@@ -72,6 +72,14 @@ hide:
 
     [:octicons-arrow-right-24: გახსნა](ai/prompts/georgian-editor.md)
 
+-   :material-slash-forward-box-outline:{ .lg .middle } **Claude Prompt Codes**
+
+    ---
+
+    /ghost, L99, ULTRATHINK, PERSONA და სხვა community კოდები ახსნითა და მაგალითებით.
+
+    [:octicons-arrow-right-24: გახსნა](ai/prompts/claude-prompt-codes.md)
+
 </div>
 
 ## კოლექციები
