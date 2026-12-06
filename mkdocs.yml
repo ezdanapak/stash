@@ -88,6 +88,8 @@ nav:
   - პრომპტები:
       - ქართული ენის რედაქტორი: ai/prompts/georgian-editor.md
       - Claude Prompt Codes: ai/prompts/claude-prompt-codes.md
+  - ხელსაწყოები:
+      - TwinDesk: tools/twindesk.md
   - ბმულები: links.md
   - ჯგუფები: groups.md
   - Inbox: inbox.md

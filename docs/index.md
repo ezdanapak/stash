@@ -80,6 +80,14 @@ hide:
 
     [:octicons-arrow-right-24: გახსნა](ai/prompts/claude-prompt-codes.md)
 
+-   :material-monitor-multiple:{ .lg .middle } **TwinDesk**
+
+    ---
+
+    ერთი მაუსი და კლავიატურა ყველა ეკრანზე (software KVM): დაყენება ყველა სისტემაზე, ქართულად.
+
+    [:octicons-arrow-right-24: გახსნა](tools/twindesk.md)
+
 </div>
 
 ## კოლექციები
