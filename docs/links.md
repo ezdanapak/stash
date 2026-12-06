@@ -45,4 +45,6 @@ tags:
 
 ## Linux
 
+- [Tetheron](https://github.com/tetheron/tetheron) — Android ტელეფონის Linux-დესკტოპთან დაკავშირება შენივე ქსელით (ანგარიშისა და შუამავალი სერვერის გარეშე): შეტყობინებები, SMS/MMS, ზარები, ფაილები, clipboard და ეკრანის mirror-ი. Microsoft Phone Link-ის ანალოგი Linux-ისთვის #linux #android
+
 ## სხვა
