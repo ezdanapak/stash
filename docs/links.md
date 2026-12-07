@@ -39,7 +39,16 @@ tags:
 
 ## უსაფრთხოება / პაროლები
 
-- [Dazy](https://github.com/AleMizandari/Dazy) — ღია კოდის WAF და reverse proxy Rust-ზე, Cloudflare Pingora-ს ბაზაზე: SQLi/XSS/SSRF/Log4Shell ამოცნობა, bot detection (JA3/JA4), DDoS დაცვა kernel-ში (nftables), PoW challenge, rate limiting, cache. ML-მოდელი შეტევების ~99.17%-ს იჭერს #უსაფრთხოება #waf #rust
+- [Dazy](https://github.com/AleMizandari/Dazy) — source-available (არაკომერციული, PolyForm Noncommercial 1.0.0) WAF და reverse proxy Rust-ზე, Cloudflare Pingora-ს ბაზაზე: SQLi/XSS/SSRF/Log4Shell ამოცნობა, bot detection (JA3/JA4), DDoS დაცვა kernel-ში (nftables), PoW challenge, rate limiting, cache #უსაფრთხოება #waf #rust
+
+    ??? note "კოდის მოკლე მიმოხილვა (2026-12-07)"
+        **ხარისხი მაღალია:** სუფთა, ძალიან კარგად დოკუმენტირებული Rust (~55k ხაზი, 11 crate), გააზრებული კონკურენტულობა (atomic CAS, striped მრიცხველები, bounded ქეშები) და ტესტირებადი დიზაინი. პიპლაინი სწორი რიგითაა: shield → კლიენტის იდენტიფიკაცია → challenge → rules → rate limit → content inspection.
+
+        **გასათვალისწინებელი:**
+
+        - ამოცნობის ბირთვი (`waap` crate) [open-appsec](https://github.com/openappsec/openappsec)-ის WAAP ენჯინის **Rust-port-ია** (Apache-2.0) და მისსავე მოდელს კითხულობს — NOTICE-ში პატიოსნად წერია. ორიგინალურია Rust-ზე გადაწერა, monotonic gradient-boosted trees, DDoS shield, bot/sensor და proxy-ინტეგრაცია.
+        - გამოცხადებული ციფრები (≈99% ამოცნობა, <0.1% false positive) dataset-სა და მგრძნობელობაზეა დამოკიდებული; რეპოს „ჭირვეულ“ benchmark-ზე false positive ~16%-მდე ადის.
+        - ლიცენზია **არაკომერციულია** — კომერციული გამოყენება აკრძალულია.
 - [12 რეპო AI-ით დაწერილი კოდის შესამოწმებლად](ai/security-repos.md) — Strix, Trivy, Nuclei, Semgrep, TruffleHog და სხვა, ერთ გვერდზე #უსაფრთხოება #github
 - [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — Claude Code-ის 83 skill bug hunting-ისა და red-team სამუშაოსთვის, დაწვრილებით → [ai/security-repos.md](ai/security-repos.md#დამატებით-bug-bounty-სთვის) #claude #უსაფრთხოება #bugbounty
 - [Bitwarden](https://chromewebstore.google.com/detail/bitwarden-password-manage/nngceckbapebfimnlniiiahkandclblb) — ღია კოდის პაროლების მენეჯერი: ძლიერი პაროლების გენერაცია, დაშიფრული საცავი, სინქრონიზაცია ყველა მოწყობილობაზე, passkey-ები და 2FA; პირადი გამოყენებისთვის უფასოა ([bitwarden.com](https://bitwarden.com/)) #უსაფრთხოება #პაროლები #chrome
