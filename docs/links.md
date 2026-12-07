@@ -39,6 +39,7 @@ tags:
 
 ## უსაფრთხოება / პაროლები
 
+- [Dazy](https://github.com/AleMizandari/Dazy) — ღია კოდის WAF და reverse proxy Rust-ზე, Cloudflare Pingora-ს ბაზაზე: SQLi/XSS/SSRF/Log4Shell ამოცნობა, bot detection (JA3/JA4), DDoS დაცვა kernel-ში (nftables), PoW challenge, rate limiting, cache. ML-მოდელი შეტევების ~99.17%-ს იჭერს #უსაფრთხოება #waf #rust
 - [12 რეპო AI-ით დაწერილი კოდის შესამოწმებლად](ai/security-repos.md) — Strix, Trivy, Nuclei, Semgrep, TruffleHog და სხვა, ერთ გვერდზე #უსაფრთხოება #github
 - [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — Claude Code-ის 83 skill bug hunting-ისა და red-team სამუშაოსთვის, დაწვრილებით → [ai/security-repos.md](ai/security-repos.md#დამატებით-bug-bounty-სთვის) #claude #უსაფრთხოება #bugbounty
 - [Bitwarden](https://chromewebstore.google.com/detail/bitwarden-password-manage/nngceckbapebfimnlniiiahkandclblb) — ღია კოდის პაროლების მენეჯერი: ძლიერი პაროლების გენერაცია, დაშიფრული საცავი, სინქრონიზაცია ყველა მოწყობილობაზე, passkey-ები და 2FA; პირადი გამოყენებისთვის უფასოა ([bitwarden.com](https://bitwarden.com/)) #უსაფრთხოება #პაროლები #chrome
