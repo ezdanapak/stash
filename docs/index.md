@@ -88,6 +88,14 @@ hide:
 
     [:octicons-arrow-right-24: გახსნა](tools/twindesk.md)
 
+-   :material-shield-lock-outline:{ .lg .middle } **GuardX**
+
+    ---
+
+    L7 DDoS დაცვა და WAF საიტის წინ (reverse proxy): დაყენება ერთი DNS ჩანაწერით, ფასები და გულწრფელი ნიუანსები.
+
+    [:octicons-arrow-right-24: გახსნა](tools/guardx.md)
+
 </div>
 
 ## კოლექციები
