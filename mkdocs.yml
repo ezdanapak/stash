@@ -1,8 +1,8 @@
 site_name: stash
 site_description: ბმულები, ჯგუფები, საინტერესო მასალები — ერთ ადგილას
-site_url: https://ezdanapak.github.io/stash/
-repo_url: https://github.com/ezdanapak/stash
-repo_name: ezdanapak/stash
+site_url: https://kapo-toolkits.github.io/stash/
+repo_url: https://github.com/kapo-Toolkits/stash
+repo_name: kapo-Toolkits/stash
 edit_uri: edit/main/docs/
 
 theme:
